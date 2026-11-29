@@ -4,6 +4,27 @@
 // "minutes" is the reading time: English word count / 200, rounded up.
 window.POSTS = [
   {
+    slug: "busy-bragging",
+    section: "writing",
+    date: "2026-11-29",
+    minutes: 3,
+    en: {
+      date: "November 29, 2026",
+      title: "When Being Busy Becomes an Achievement",
+      excerpt: "On busy bragging, a 100-hour week, and why a packed schedule isn't the same as a meaningful one."
+    },
+    es: {
+      date: "29 de noviembre de 2026",
+      title: "Cuando estar ocupado se convierte en un logro",
+      excerpt: "Sobre el busy bragging, una semana de cien horas y por qué una agenda llena no es lo mismo que una vida con sentido."
+    },
+    ar: {
+      date: "٢٩ تشرين الثاني ٢٠٢٦",
+      title: "لما يصير الانشغال إنجاز",
+      excerpt: "عن التباهي بالانشغال، وأسبوع فيه مية ساعة شغل، وليش الجدول المليان مو دايماً يعني حياة إلها معنى."
+    }
+  },
+  {
     slug: "words-for-love-in-arabic",
     section: "languages",
     date: "2026-11-10",
