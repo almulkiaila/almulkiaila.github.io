@@ -344,6 +344,20 @@ h2 .rule {
   stroke-linecap: round;
 }
 
+.post-photo {
+  margin: 2.25rem 0;
+  padding: 0.6rem;
+  border: 1px solid rgba(212, 154, 163, 0.55);
+  border-radius: 4px;
+  background: var(--bg-soft);
+}
+.post-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 2px;
+}
+
 .post-icon .pupil { fill: var(--pink); stroke: none; }
 
 .prose em { color: var(--pink-deep); }

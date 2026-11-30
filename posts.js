@@ -4,6 +4,27 @@
 // "minutes" is the reading time: English word count / 200, rounded up.
 window.POSTS = [
   {
+    slug: "how-is-santa-claus",
+    section: "writing",
+    date: "2026-11-30",
+    minutes: 2,
+    en: {
+      date: "November 30, 2026",
+      title: "How Is Santa Claus?",
+      excerpt: "A paper heart that fell out of an old book, fourteen years later, and the little girl who wrote it."
+    },
+    es: {
+      date: "30 de noviembre de 2026",
+      title: "¿Qué tal Papá Noel?",
+      excerpt: "Un corazón de papel que se cayó de un libro viejo catorce años después, y la niña que lo escribió."
+    },
+    ar: {
+      date: "٣٠ تشرين الثاني ٢٠٢٦",
+      title: "كيفو بابا نويل؟",
+      excerpt: "قلب من ورق وقع من كتاب قديم بعد ١٤ سنة، والبنت الصغيرة يلي كتبتو."
+    }
+  },
+  {
     slug: "busy-bragging",
     section: "writing",
     date: "2026-11-29",
